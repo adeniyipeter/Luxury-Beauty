@@ -314,6 +314,10 @@ import { Service, ServiceCategory, StaffProfile, TimeSlot, Appointment } from '@
                     <span>Pay at Studio (Cash, Card, or Transfer on arrival)</span>
                   </label>
                   <label class="radio-label">
+                    <input type="radio" name="payMethod" value="BANK_TRANSFER" [(ngModel)]="payMethod" />
+                    <span>Bank Transfer</span>
+                  </label>
+                  <label class="radio-label">
                     <input type="radio" name="payMethod" value="CARD" [(ngModel)]="payMethod" />
                     <span>Pay Online with Card (Paystack/Flutterwave)</span>
                   </label>
@@ -347,7 +351,7 @@ import { Service, ServiceCategory, StaffProfile, TimeSlot, Appointment } from '@
 
               <div class="summary-item">
                 <span class="label">Location</span>
-                <span class="val">14 Victoria Island Blvd, Lagos</span>
+                <span class="val">River Road, Jushi Waje, Sabon Gari, Zaria, Kaduna State, Nigeria</span>
               </div>
 
               <hr />
@@ -420,8 +424,33 @@ import { Service, ServiceCategory, StaffProfile, TimeSlot, Appointment } from '@
               </div>
               <div class="c-row">
                 <span>Payment:</span>
-                <strong>{{ apt.paymentMethod === 'PAY_AT_SALON' ? 'Pay upon arrival at studio' : 'Paid' }}</strong>
+                <strong>
+                  {{
+                    apt.paymentMethod === 'BANK_TRANSFER'
+                      ? 'Bank transfer required'
+                      : apt.paymentMethod === 'PAY_AT_SALON'
+                        ? 'Pay upon arrival at studio'
+                        : 'Paid'
+                  }}
+                </strong>
               </div>
+            </div>
+
+            <div class="payment-account-card">
+              <h3>Bank Transfer Details</h3>
+              <div class="account-row">
+                <span>Bank Name</span>
+                <strong>Zenith Bank</strong>
+              </div>
+              <div class="account-row">
+                <span>Account Name</span>
+                <strong>Ayuba Sunada</strong>
+              </div>
+              <div class="account-row">
+                <span>Account Number</span>
+                <strong>898904030</strong>
+              </div>
+              <p>Please transfer the total amount to the account above and keep your transfer receipt for confirmation at the studio.</p>
             </div>
 
             <p class="confirmation-note">
@@ -1047,6 +1076,41 @@ import { Service, ServiceCategory, StaffProfile, TimeSlot, Appointment } from '@
         }
       }
 
+      .payment-account-card {
+        background: rgba(255, 255, 255, 0.72);
+        border: 1px solid rgba(125, 94, 73, 0.14);
+        border-radius: var(--radius-sm);
+        padding: 1.25rem;
+        text-align: left;
+        margin-bottom: 1.5rem;
+        box-shadow: 0 12px 30px rgba(38, 25, 12, 0.04);
+
+        h3 {
+          margin: 0 0 0.9rem;
+          font-size: 1.05rem;
+          color: var(--color-primary);
+        }
+
+        .account-row {
+          display: flex;
+          justify-content: space-between;
+          gap: 0.75rem;
+          padding: 0.55rem 0;
+          border-bottom: 1px solid rgba(125, 94, 73, 0.12);
+          font-size: 0.9rem;
+
+          span { color: var(--color-text-secondary); }
+          strong { color: var(--color-primary); text-align: right; }
+        }
+
+        p {
+          margin: 0.9rem 0 0;
+          font-size: 0.85rem;
+          color: var(--color-text-secondary);
+          line-height: 1.5;
+        }
+      }
+
       .confirmation-note {
         font-size: 0.88rem;
         color: var(--color-text-secondary);
@@ -1119,7 +1183,7 @@ export class BookingComponent implements OnInit {
   promoMessage = '';
   promoSuccess = false;
   discountAmount = 0;
-  payMethod = 'PAY_AT_SALON';
+  payMethod = 'BANK_TRANSFER';
   submittingBooking = false;
   bookingError = '';
 

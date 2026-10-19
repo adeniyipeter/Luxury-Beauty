@@ -28,7 +28,7 @@ import { FormsModule } from '@angular/forms';
                 <div class="icon-wrap"><i class="fa-solid fa-location-dot"></i></div>
                 <div>
                   <strong>Studio Address</strong>
-                  <p>14 Victoria Island Boulevard, Victoria Island, Lagos, Nigeria</p>
+                  <p>River Road, Jushi Waje, Sabon Gari, Zaria, Kaduna State, Nigeria</p>
                 </div>
               </div>
 
@@ -36,7 +36,7 @@ import { FormsModule } from '@angular/forms';
                 <div class="icon-wrap"><i class="fa-solid fa-phone"></i></div>
                 <div>
                   <strong>Telephone & Concierge</strong>
-                  <p>+234 801 234 5678</p>
+                  <p>09033124796</p>
                 </div>
               </div>
 

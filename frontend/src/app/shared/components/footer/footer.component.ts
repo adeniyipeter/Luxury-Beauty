@@ -56,11 +56,11 @@ import { RouterModule } from '@angular/router';
             <h4>Salon Atelier</h4>
             <div class="info-item">
               <i class="fa-solid fa-location-dot"></i>
-              <span>14 Victoria Island Boulevard, Lagos, Nigeria</span>
+              <span>River Road, Jushi Waje, Sabon Gari, Zaria, Kaduna State, Nigeria</span>
             </div>
             <div class="info-item">
               <i class="fa-solid fa-phone"></i>
-              <span>+234 801 234 5678</span>
+              <span>09033124796</span>
             </div>
             <div class="info-item">
               <i class="fa-solid fa-envelope"></i>

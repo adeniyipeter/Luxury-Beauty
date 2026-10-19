@@ -510,9 +510,9 @@ export class AdminDashboardComponent implements OnInit {
   // Salon settings
   settingName = 'Veya Beauty Studio';
   settingTagline = 'Beautiful Hair. Beautiful You.';
-  settingPhone = '+234 801 234 5678';
+  settingPhone = '09033124796';
   settingHours = 'Mon - Sat: 9:00 AM - 7:00 PM | Sun: 12:00 PM - 6:00 PM';
-  settingAddress = '14 Victoria Island Boulevard, Lagos, Nigeria';
+  settingAddress = 'River Road, Jushi Waje, Sabon Gari, Zaria, Kaduna State, Nigeria';
 
   ngOnInit() {
     this.loadDashboard();

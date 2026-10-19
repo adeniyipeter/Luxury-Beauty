@@ -8,7 +8,7 @@ export const createAppointmentSchema = z.object({
     startTime: z.string().regex(/^([01]\d|2[0-3]):([0-5]\d)$/, 'Start time must be formatted as HH:MM'),
     notes: z.string().max(500).optional(),
     promoCode: z.string().optional(),
-    paymentMethod: z.enum(['PAY_AT_SALON', 'CARD', 'ONLINE']).optional().default('PAY_AT_SALON'),
+    paymentMethod: z.enum(['PAY_AT_SALON', 'CARD', 'ONLINE', 'BANK_TRANSFER']).optional().default('PAY_AT_SALON'),
   }),
 });
 
