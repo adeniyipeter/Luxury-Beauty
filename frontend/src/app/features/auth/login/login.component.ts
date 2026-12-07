@@ -15,7 +15,7 @@ import { AuthService } from '@core/services/auth.service';
           <!-- Logo & Brand Header -->
           <div class="auth-header text-center">
             <a routerLink="/" class="auth-logo">
-              <span class="logo-accent">Veya</span> Beauty Studio
+              <span class="logo-accent">Saloon Appointment </span> <span class="logo-primary">Booking System</span>
             </a>
             <p class="tagline">Sign in to manage your appointments & bespoke treatments</p>
 

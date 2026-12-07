@@ -14,7 +14,7 @@ import { RouterModule } from '@angular/router';
           <span class="badge badge-accent">Our Heritage & Craft</span>
           <h1>Artistry, Precision & Pure Care</h1>
           <p>
-            Veya Beauty Studio was founded to redefine the beauty atelier experience in Nigeria — harmonizing traditional African hair heritage with clinical esthetic precision.
+            Saloon Appointment Booking System was founded to redefine the beauty atelier experience in Nigeria — harmonizing traditional African hair heritage with clinical esthetic precision.
           </p>
         </div>
       </section>

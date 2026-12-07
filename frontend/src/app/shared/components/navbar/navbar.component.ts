@@ -2,17 +2,18 @@ import { Component, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { RouterModule } from '@angular/router';
 import { AuthService } from '../../../core/services/auth.service';
+import { AboutComponent } from '@features/about/about.component';
 
 @Component({
   selector: 'app-navbar',
   standalone: true,
-  imports: [CommonModule, RouterModule],
+  imports: [CommonModule, RouterModule, AboutComponent],
   template: `
     <header class="navbar">
       <div class="container navbar-inner">
         <!-- Logo -->
         <a routerLink="/" class="logo">
-          <span class="logo-accent">Veya</span> Beauty Studio
+          <span class="logo-accent">Saloon Appointment </span> <span class="logo-primary">Booking System</span>
         </a>
 
         <!-- Desktop Navigation -->
@@ -124,6 +125,8 @@ import { AuthService } from '../../../core/services/auth.service';
       color: var(--color-primary);
       letter-spacing: -0.02em;
       white-space: nowrap;
+      display:flex;
+      flex-direction: column;
 
       .logo-accent {
         color: var(--color-accent);

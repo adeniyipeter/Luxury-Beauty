@@ -77,7 +77,7 @@ import { RouterModule } from '@angular/router';
         </div>
 
         <div class="footer-bottom">
-          <p>&copy; 2026 Veya Beauty Studio. All rights reserved.</p>
+          <p>&copy; 2026 Saloon Appointment  Booking System. All rights reserved.</p>
           <div class="legal-links">
             <a href="#">Privacy Policy</a>
             <span class="dot">&bull;</span>
