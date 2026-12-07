@@ -154,7 +154,7 @@ import { AboutComponent } from '@features/about/about.component';
       border-bottom: 1px solid var(--color-border);
       box-shadow: var(--shadow-lg);
       z-index: 999;
-
+      height:50vh;
       &.open {
         display: flex;
       }
